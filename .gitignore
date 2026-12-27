@@ -1,0 +1,67 @@
+# Python bytecode & IDE
+__pycache__/
+*.py[cod]
+*$py.class
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.DS_Store
+
+# Secrets & local environment
+.env
+.env.local
+*.pem
+*.key
+assets/client_secret.json
+assets/youtube_token.json
+assets/auth_url.txt
+src/client_secret.json
+client_secret.json
+credentials.json
+
+# Binary assets, media, & generated outputs
+/assets/
+/Videos/
+/Video 11/
+/Video 12/
+/Video 13/
+/scratch/
+/data/output/
+/data/input/
+/data/thumbnails/
+/data/topics_tracker.txt
+*.png
+*.jpg
+*.jpeg
+*.jfif
+*.webp
+*.gif
+*.bmp
+*.svg
+*.ico
+*.mp3
+*.wav
+*.ogg
+*.m4a
+*.mp4
+*.webm
+*.mov
+*.otf
+*.ttf
+
+# Frontend dependencies, build output, lockfile & static assets
+Website View/node_modules/
+Website View/dist/
+Website View/dist-ssr/
+Website View/package-lock.json
+Website View/public/
+Website View/src/assets/
+
+# Non-code / superseded v1 docs & scratch files
+/tests/testing.ipynb
+/docs/Junk/
+/docs/PROJECT_ARCHITECTURE.md
+/docs/AI_SCRIPT_GENERATOR_PROMPT.md
+/docs/AUTOMATED_VIDEO_MAKER_INSTRUCTIONS.md
+/docs/THUMBNAIL_FORMULA_GUIDE.md
+/sakura_uchiha_script_video11.md
